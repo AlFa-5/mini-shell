@@ -1,0 +1,12 @@
+# fichiers compilés
+*.o
+*.out
+mini-shell
+
+# fichiers temporaires
+*~
+*.swp
+
+# dossiers IDE
+.vscode/
+.idea/
