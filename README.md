@@ -11,6 +11,7 @@ Un mini shell écrit en C, supportant les commandes simples, les pipes et l'expa
 - Personnalisation du prompt avec l'option `-p NOM`
 
 ## Structure du projet
+```text
 mini-shell/
 ├─ include/ # fichiers header (.h)
 │ └─ commande.h
@@ -21,6 +22,7 @@ mini-shell/
 ├─ Makefile # compilation
 ├─ README.md # ce fichier
 └─ .gitignore # fichiers à ignorer par git
+```
 
 
 ## Compilation
