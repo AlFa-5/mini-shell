@@ -8,8 +8,10 @@ Un mini shell écrit en C, supportant les commandes simples, les pipes et l'expa
 - Support des pipes (`|`)
 - Gestion des variables d'environnement (`$VAR`)
 - Gestion des signaux (`Ctrl+C`)
-- Personnalisation du prompt avec l'option `-p NOM`
 
+## Limites
+- Aucun gestion terminaux
+- Pas de commande interne
 ## Structure du projet
 ```text
 mini-shell/
@@ -27,8 +29,8 @@ mini-shell/
 
 ## Compilation
 
-Pour compiler le projet, il suffit de lancer : make
-L'exécutable mini-shell sera généré dans le dossier courant.
+- Pour compiler le projet, il suffit de lancer : make
+- L'exécutable mini-shell sera généré dans le dossier courant.
 
 ## Utilisation
 
